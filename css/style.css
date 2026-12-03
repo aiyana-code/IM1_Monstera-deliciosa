@@ -1,0 +1,56 @@
+@font-face {
+    font-family: "";
+    src: url() format("woff2");
+}
+
+:root {
+    --color-background: #FAF1E4;
+    --color-primary: #434A40;
+    --color-secondary: #788771;
+    --color-third: #ECBCC9;
+    --text-color-dark: #434A40;
+    --text-color-light: #FAF1E4;
+
+    --global-max-width: 1200px;
+}
+
+[data-theme="dark"] {
+    --color-background: #000000;
+    --color-primary: #434A40;
+    --color-secondary: #788771;
+    --color-third: #ECBCC9;
+    --text-color-light: #FAF1E4;
+    --text-color-dark: #434A40;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--color-background);
+
+}
+
+header {
+    background-color: var(--color-primary);
+}
+
+
+
+footer {
+    background-color: var(--color-primary);
+    padding: 20px 0;
+
+    .footer-content {
+        display: flex;
+        justify-content: space-between;
+        max-width: var(--global-max-width);
+        margin: 0 auto;
+        p{
+            color: var(--text-color-light);
+            font-family: "", sans-serif;
+        }
+    }
+}
