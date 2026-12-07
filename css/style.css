@@ -1,6 +1,11 @@
 @font-face {
-    font-family: "";
-    src: url() format("woff2");
+    font-family: "Outfit";
+    src: url("../fonts/Outfit-VariableFont_wght.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Raleway";
+    src: url("../fonts/Raleway-VariableFont_wght.woff2") format("woff2");
 }
 
 :root {
