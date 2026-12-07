@@ -119,21 +119,22 @@ main {
         gap: 40px;
         position: relative;
         isolation: isolate;
+        z-index: 1;
 
         &::before {
             content: "";
             position: absolute;
             z-index: -1;
             top: 0;
-            bottom: 0;
+            bottom: -110px;
             left: 50%;
             width: 100vw;
             transform: translateX(-50%);
 
             background-image: url("../img/pflanze.svg");
             background-repeat: no-repeat;
-            background-position: center top;
-            background-size: cover;
+            background-position: center bottom;
+            background-size: 120% auto;
 
         }
 
@@ -189,23 +190,119 @@ main {
     }
 }
 
-footer {
-    background-color: var(--color-primary);
-    padding: 180px 0;
+.card-wrapper-uebermich{
+    display: grid;
+    flex-direction: column;
+    gap: 40px;
+    position: relative;
+    isolation: isolate;
+    z-index: 1;
 
-    .footer-content {
+    &::before {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        top: 0;
+        bottom: -110px;
+        left: 50%;
+        width: 100vw;
+        transform: translateX(-50%);
+    }
+
+    article {
+        width: 45%;
+        box-sizing: border-box;
+        background-color: color-mix(in srgb, var(--color-secondary) 90%, transparent);
         display: flex;
-        justify-content: space-between;
-        max-width: var(--global-max-width);
-        margin: 0 auto;
+        flex-direction: column;
+        align-items: center;
+        padding: 60px;
+        border-radius: 20px;
 
-        p{
-            color: var(--text-color-light);
-            font-family: "Raleway", sans-serif;
+        h3 {
+            font-family: "Outfit", sans-serif;
+            text-transform: uppercase;
+            font-weight: 800;
+            font-size: 3.75rem;
+            line-height: 0.9;
+            color: var(--color-third);
         }
     }
 }
 
+footer {
+    background-color: var(--color-primary);
+    padding: 180px 0;
+    position: relative;
+    z-index: 0; /*trägt dazu bei, dass der Topf über den Footer hinaus geht*/
+
+    .footer-content {
+        display: grid;
+        grid-template-columns: auto auto auto;
+        justify-content: space-between; /* Spalten verteilen sich über die Breite */
+        row-gap: 80px; /* Abstand zwischen Navigation und unterer Zeile */
+        max-width: var(--global-max-width);
+        margin: 0 auto;
+
+    }
+
+    h4 {
+        font-family: "Raleway", sans-serif;
+        text-transform: uppercase;
+        font-weight: 600;
+        font-size: 1.875rem;
+        color: var(--text-color-light);
+        margin-bottom: 30px;
+    }
+
+    ul {
+        list-style-type: none;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    li, a {
+        font-family: "Raleway", sans-serif;
+        font-weight: 300;
+        font-size: 1.875rem;
+        color: var(--text-color-light);
+        text-decoration: none;
+    }
+
+    p {
+        font-family: "Outfit", sans-serif;
+        font-weight: 300;
+        font-size: 1.875rem;
+        color: var(--text-color-light);
+        align-self: center;
+
+        strong {
+            font-weight: 700;
+        }
+    }
+
+    button{
+        grid-column: 3; /* dritte Spalte, unter "Rechtliches"*/
+        justify-self: start;
+        font-family: "Outfit", sans-serif;
+        font-weight: 500;
+        font-size: 1.875rem;
+        color: var(--text-color-light);
+        background-color: var(--color-secondary);
+        border: none;
+        border-radius: 50px;
+        padding: 15px 35px;
+        cursor: pointer;
+
+    }
+}
+
+
 @media (max-width: 768px) {
 
+    .hauptnav {
+        flex-direction: column;
+        align-items: center;
+    }
 }
