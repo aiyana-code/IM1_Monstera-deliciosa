@@ -1,11 +1,13 @@
 @font-face {
     font-family: "Outfit";
     src: url("../fonts/Outfit-VariableFont_wght.woff2") format("woff2");
+    font-weight: 100 900;
 }
 
 @font-face {
     font-family: "Raleway";
     src: url("../fonts/Raleway-VariableFont_wght.woff2") format("woff2");
+    font-weight: 100 900;
 }
 
 :root {
@@ -66,6 +68,8 @@ header {
     a {
         font-family: "Raleway", sans-serif;
         color: var(--text-color-light);
+        font-weight: 400;
+        font-size: 1.875rem;
     }
 }
 
@@ -90,7 +94,7 @@ main {
     h2{
         font-family: "Outfit", sans-serif;
         color: var(--text-color-dark);
-        font-weight: bold;
+        font-weight: 700;
         font-size: 5rem;
         text-align: center;
     }
@@ -117,6 +121,8 @@ main {
             h3{
                 font-family: "Outfit", sans-serif;
                 text-transform: uppercase;
+                font-weight: 800;
+                font-size: 3.75rem;
                 color: var(--color-third);
             }
 
@@ -131,10 +137,8 @@ main {
             a{
                 font-family: "Raleway", sans-serif;
                 color: #FAF1E4;
-            }
-
-            img {
-                width: 80%;
+                font-weight: 300;
+                font-size: 1.875rem;
             }
         }
     }
@@ -147,7 +151,7 @@ main {
 
 footer {
     background-color: var(--color-primary);
-    padding: 20px 0;
+    padding: 180px 0;
 
     .footer-content {
         display: flex;
