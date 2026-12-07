@@ -27,7 +27,7 @@
     --color-secondary: #788771;
     --color-third: #ECBCC9;
     --text-color-light: #FAF1E4;
-    --text-color-dark: #434A40;
+    --text-color-dark: #FAF1E4;
 }
 
 * {
@@ -83,7 +83,7 @@ main {
         margin: 40px 0;
     }
 
-    .abstand-card-wrapper{
+    .abstand-card-wrapper {
         padding-bottom: 160px;
     }
 
@@ -91,7 +91,7 @@ main {
         font-family: "Outfit", sans-serif;
         text-transform: uppercase;
         font-weight: 800;
-        font-size: 13.125rem;
+        font-size: 12rem;
         line-height: 0.9;
         color: var(--text-color-dark);
         text-align: center;
@@ -175,48 +175,30 @@ main {
         }
 
         article:nth-child(odd) {
-                align-self: flex-start; /* links */
+            align-self: flex-start; /* links */
         }
 
         article:nth-child(even) {
-                align-self: flex-end; /* rechts */
+            align-self: flex-end; /* rechts */
         }
 
-    }
-
-    form {
-        display: flex;
-        flex-direction: column;
     }
 }
 
 .card-wrapper-uebermich{
     display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     flex-direction: column;
-    gap: 40px;
-    position: relative;
-    isolation: isolate;
-    z-index: 1;
-
-    &::before {
-        content: "";
-        position: absolute;
-        z-index: -1;
-        top: 0;
-        bottom: -110px;
-        left: 50%;
-        width: 100vw;
-        transform: translateX(-50%);
-    }
+    gap: 65px;
 
     article {
-        width: 45%;
+        width: 100%;
         box-sizing: border-box;
         background-color: color-mix(in srgb, var(--color-secondary) 90%, transparent);
         display: flex;
         flex-direction: column;
         align-items: center;
-        padding: 60px;
+        padding: 180px;
         border-radius: 20px;
 
         h3 {
@@ -227,7 +209,30 @@ main {
             line-height: 0.9;
             color: var(--color-third);
         }
+
+        img {
+            width: 80%;
+        }
     }
+}
+
+.kontaktformular{
+    font-family: "Outfit", sans-serif;
+    font-weight: 800;
+    font-size: 5rem;
+    text-transform: uppercase;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label{
+    font-family: "Outfit", sans-serif;
+    font-weight: 500;
+    font-size: 1.875rem;
+    color: var(--text-color-dark);
 }
 
 footer {
@@ -297,7 +302,6 @@ footer {
 
     }
 }
-
 
 @media (max-width: 768px) {
 

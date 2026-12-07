@@ -9,6 +9,80 @@
     <title>Kontakt</title>
 </head>
 <body>
+<header>
+    <nav class="hauptnav">
+        <ul>
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li>
+                <a href="uebermich.html">Über mich</a>
+            </li>
+            <li>
+                <a href="kontakt.html">Kontakt</a>
+            </li>
+        </ul>
+
+    </nav>
+
+</header>
+
+<main>
+    <section class="kontaktformular">
+        <h2>Kontaktformular</h2>
+    </section>
+    <form action="">
+        <label for="vorname">Vorname*:</label>
+        <input type="text" name="vorname" id="vorname" required placeholder="Max">
+
+        <label for="nachname">Nachname*:</label>
+        <input type="text" name="nachname" id="nachname" required placeholder="Muster">
+
+        <label for="email">E-Mail*:</label>
+        <input type="email" name="email" id="email" required placeholder="max.muster@gmail.com">
+
+        <label for="nachricht">Bemerkung*:</label>
+        <textarea name="nachricht" id="nachricht" cols="30" rows="10" required placeholder="Liebes Monstera deliciosa Team..."></textarea>
+
+        <label for="agb">Ich akzeptiere die AGB's*</label>
+        <input type="checkbox" name="agb" id="agb" required>
+
+        <input type="submit" value="*Kontakt aufnehmen" required>
+
+    </form>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <nav>
+            <h4>Kontakt</h4>
+            <ul>
+                <li><a href="kontakt.html">Kontaktformular</a></li>
+            </ul>
+        </nav>
+
+        <nav>
+            <h4>Information</h4>
+            <ul>
+                <li><a href="uebermich.html">Über mich</a></li>
+            </ul>
+        </nav>
+
+        <nav>
+            <h4>Rechtliches</h4>
+            <ul>
+                <li>AGB</li>
+                <li><a href="impressum.html">Impressum</a></li>
+            </ul>
+        </nav>
+
+        <p>©2026 | <strong>Monstera.</strong></p>
+        <button id="toggle-theme">Lightswitch</button>
+
+    </div>
+</footer>
+
+<script src="js/theme-toggle.js"></script>
 
 </body>
 </html>
