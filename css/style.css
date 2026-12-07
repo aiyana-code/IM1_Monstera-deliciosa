@@ -42,7 +42,108 @@ header {
     background-color: var(--color-primary);
 }
 
+.hauptnav {
 
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    ul {
+        background-color: #434A40;
+        list-style-type: none;
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end;
+        /*ist automatisch linksbündig, wenn nichts anderes eingestellt wird*/
+        gap: 20px;
+    }
+
+    a {
+        font-family: "Raleway", sans-serif;
+        color: var(--text-color-light);
+    }
+}
+
+main {
+    background-color: var(--color-background);
+    max-width: var(--global-max-width);
+    margin: 0 auto;
+
+    section {
+        margin: 40px 0;
+    }
+
+    h1{
+        font-family: "Outfit", sans-serif;
+        text-transform: uppercase;
+        font-weight: 800;
+        font-size: 13.125rem;
+        color: var(--text-color-dark);
+        text-align: center;
+    }
+
+    h2{
+        font-family: "Outfit", sans-serif;
+        color: var(--text-color-dark);
+        font-weight: bold;
+        font-size: 5rem;
+        text-align: center;
+    }
+
+    p {
+        font-family: "Raleway", sans-serif;
+        font-weight: 300;
+        font-size: 1.875rem;
+        color: var(--text-color-dark);
+        text-align: center;
+    }
+
+    .card-wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 10px;
+
+        article {
+            background-color: var(--color-secondary);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 10px;
+            h3{
+                font-family: "Outfit", sans-serif;
+                text-transform: uppercase;
+                color: var(--color-third);
+            }
+
+            p{
+                font-family: "Raleway", sans-serif;
+                font-weight: 300;
+                font-size: 1.875rem;
+                color: var(--text-color-light);
+                text-align: center;
+            }
+
+            a{
+                font-family: "Raleway", sans-serif;
+                color: #FAF1E4;
+            }
+
+            img {
+                width: 80%;
+            }
+        }
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+    }
+}
 
 footer {
     background-color: var(--color-primary);
@@ -55,7 +156,7 @@ footer {
         margin: 0 auto;
         p{
             color: var(--text-color-light);
-            font-family: "", sans-serif;
+            font-family: "Raleway", sans-serif;
         }
     }
 }
