@@ -32,8 +32,18 @@
         <h2>Kontaktformular</h2>
     </section>
     <form action="">
-        <label for="vorname">Vorname*:</label>
+        <!--form = Formular, fasst alle Eingabefelder zusammen.
+             action = wohin die Daten beim Absenden geschickt werden.
+             Leer ("") heisst: an dieselbe Seite. Ohne Server passiert also nichts Sinnvolles.-->
+
+        <label for="vorname">Vorname*:</label> <!--label = Beschriftung des Feldes.-->
         <input type="text" name="vorname" id="vorname" required placeholder="Max">
+        <!--input= Eingabefeld
+            type= einzeiliges Textfeld
+            name= Name, unter dem der Wert beim Absenden mitgeschickt wird.
+            id= eindeutige Kennung, damit das label sie findet. Muss auf der Seite einmalig sein.
+            required= Das Formular lässt sich nur absenden, wenn das Feld ausgefüllt ist
+            placeholder= grauer Beispieltext-->
 
         <label for="nachname">Nachname*:</label>
         <input type="text" name="nachname" id="nachname" required placeholder="Muster">
@@ -43,6 +53,8 @@
 
         <label for="nachricht">Bemerkung*:</label>
         <textarea name="nachricht" id="nachricht" cols="30" rows="10" required placeholder="Liebes Monstera deliciosa Team..."></textarea>
+        <!--textarea = mehrzeiliges Textfeld.-->
+
 
         <label for="agb">Ich akzeptiere die AGB's*</label>
         <input type="checkbox" name="agb" id="agb" required>

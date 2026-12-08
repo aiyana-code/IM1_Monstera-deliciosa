@@ -1,19 +1,23 @@
 <!doctype html>
 <html lang="de">
-<head>
-    <meta charset="UTF-8">
+<head> <!--Der head enthält Infos für den Browser, nichts davon wird auf der Seite angezeigt-->
+    <meta charset="UTF-8"> <!--Zeichenkodierung-->
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <link rel="stylesheet" href="css/style.css">
     <title>Monstera deliciosa</title>
 </head>
-<body>
-<header>
-    <nav class="hauptnav">
-        <ul>
-            <li>
-                <a href="index.html">Home</a>
+<body> <!--Der body enthält alles, was auf der Seite sichtbar ist-->
+
+<!--============================================
+HEADER
+============================================-->
+<header> <!--Kopfbereich der Seite (semantisches Element, nicht einfach ein div)-->
+    <nav class="hauptnav"> <!--nav = Navigationsbereich. class="hauptnav" ist der Name, mit dem das CSS ihn anspricht (.hauptnav)-->
+        <ul> <!--ul = ungeordnete Liste (Aufzählung ohne Nummern)-->
+            <li> <!--li = ein Listeneintrag-->
+                <a href="index.html">Home</a> <!--a = Link. href = Ziel. Text dazwischen = was man anklickt-->
             </li>
             <li>
                 <a href="uebermich.html">Über mich</a>
@@ -27,16 +31,25 @@
 
 </header>
 
-    <main>
-        <section>
+<!--============================================
+MAIN: STARTSEITE
+============================================-->
+    <main> <!--main = Hauptinhalt der Seite. Es darf nur ein einziges main pro Seite geben-->
+        <section> <!--section = thematischer Abschnitt. Dieser ist der Titelbereich-->
             <h1>Monstera.</h1>
             <h2>deliciosa</h2>
         </section>
-        <section class="abstand-card-wrapper">
+        <section class="abstand-card-wrapper">  <!--Die Klasse gibt im CSS den Abstand nach unten (padding-bottom)-->
             <p>Die Monstera deliciosa ist eine tropische Kletterpflanze, die ursprünglich aus den Regenwäldern Zentralamerikas stammt und sich von Südmexiko bis nach Panama erstreckt. Im Laufe der Jahrzehnte hat sie sich von einer wilden Waldbewohnerin zu einer der weltweit bekanntesten und begehrtesten Zimmerpflanzen entwickelt, die für ihr dramatisches Laub und ihre architektonische Präsenz geschätzt wird.</p>
         </section>
+
+        <!---------- Kartenbereich mit Pflanze ---------->
         <section class="card-wrapper">
+            <!--Abschnitt mit den Karten. Im CSS ist das der Bezugspunkt für die Pflanze im Hintergrund
+             und das Flex-Layout, das die Karten untereinander anordnet-->
             <article>
+                <!--article = in sich abgeschlossener Inhalt, hier eine Karte.
+                 Im CSS: nth-child(odd) = links, nth-child(even) = rechts-->
                 <h3>Monstera.</h3>
                 <h3>Samen</h3>
                 <p>Die Samen der Monstera sind hellgrün, herzförmig und verlieren aufgrund fehlender Keimruhe extrem schnell ihre Keimfähigkeit. Es ist also Vorsicht angesagt.</p>
@@ -63,8 +76,12 @@
         </section>
     </main>
 
-    <footer>
+<!--============================================
+FOOTER
+============================================-->
+    <footer> <!--Fussbereich der Seite (semantisch)-->
         <div class="footer-content">
+            <!--div = neutrale Box ohne Bedeutung. Dient hier als Raster-Container (display: grid im CSS)-->
             <nav>
                 <h4>Kontakt</h4>
                 <ul>
@@ -89,11 +106,15 @@
 
             <p>©2026 | <strong>Monstera.</strong></p>
             <button id="toggle-theme">Lightswitch</button>
+            <!--Button zum Umschalten Hell/Dunkel. id="toggle-theme" ist die eindeutige Kennung,
+             über die js/theme-toggle.js den Button findet-->
 
         </div>
     </footer>
 
     <script src="js/theme-toggle.js"></script>
+    <!--JavaScript-Datei am Ende des body: Die Seite ist dann schon geladen,
+    wenn der Browser den Button sucht-->
 
 </body>
 </html>
